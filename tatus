@@ -1,0 +1,15 @@
+[33mcommit f5fda164a1fe2236997b4e7f586278b7615937f4[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: jimmysamueloluwasuyi <jimmysamueloluwasuyi@gmail.com>
+Date:   Sun Sep 27 23:45:10 2026 +0100
+
+    git add .
+    git commit -m "Jimmy"
+
+ .idea/.gitignore                    | 10 [31m----------[m
+ .idea/misc.xml                      |  6 [31m------[m
+ .idea/modules.xml                   |  8 [31m--------[m
+ creditCard.iml                      | 55 [31m-------------------------------------------------------[m
+ src/Main.java                       | 15 [31m---------------[m
+ src/creditCard/CreditCard.java      | 62 [32m++++++++++++++++++++++++++++++[m[31m--------------------------------[m
+ test/creditCard/CreditCardTest.java | 71 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m----------------[m
+ 7 files changed, 85 insertions(+), 142 deletions(-)
